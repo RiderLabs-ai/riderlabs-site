@@ -1,0 +1,1306 @@
+strace: Process 26532 attached
+strace: Process 26533 attached
+strace: Process 26534 attached
+strace: Process 26535 attached
+strace: Process 26536 attached
+[pid 26528] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26528] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26528] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26528] syscall_0x1b7(0xffffffffffffff9c, 0xc00002a570, 0x1, 0x200, 0, 0) = 0
+[pid 26528] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26533] syscall_0x1b7(0xffffffffffffff9c, 0xc00012c060, 0x1, 0x200, 0, 0) = 0
+strace: Process 26543 attached
+strace: Process 26544 attached
+[pid 26544] +++ exited with 0 +++
+strace: Process 26545 attached
+strace: Process 26546 attached
+strace: Process 26547 attached
+strace: Process 26548 attached
+strace: Process 26549 attached
+[pid 26546] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26546, si_uid=1000} ---
+strace: Process 26550 attached
+strace: Process 26551 attached
+strace: Process 26552 attached
+strace: Process 26553 attached
+strace: Process 26554 attached
+strace: Process 26555 attached
+[pid 26545] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26545, si_uid=1000} ---
+[pid 26546] syscall_0x1b7(0xffffffffffffff9c, 0xc000012190, 0x1, 0x200, 0, 0) = 0
+[pid 26545] syscall_0x1b7(0xffffffffffffff9c, 0xc0000121a0, 0x1, 0x200, 0, 0) = 0
+[pid 26545] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26545, si_uid=1000} ---
+[pid 26546] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26546, si_uid=1000} ---
+[pid 26545] write(1, "[go1.1 go1.2 go1.3 go1.4 go1.5 g"..., 147) = 147
+[pid 26553] +++ exited with 0 +++
+[pid 26555] +++ exited with 0 +++
+[pid 26552] +++ exited with 0 +++
+[pid 26554] +++ exited with 0 +++
+[pid 26545] +++ exited with 0 +++
+[pid 26535] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26545, si_uid=1000, si_status=0, si_utime=0, si_stime=4} ---
+[pid 26547] syscall_0x1b7(0xffffffffffffff9c, 0xc000444060, 0x1, 0x200, 0, 0) = 0
+strace: Process 26559 attached
+strace: Process 26560 attached
+strace: Process 26561 attached
+strace: Process 26562 attached
+[pid 26559] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26559, si_uid=1000} ---
+strace: Process 26563 attached
+[pid 26559] syscall_0x1b7(0xffffffffffffff9c, 0xc00012a0c0, 0x1, 0x200, 0, 0) = 0
+[pid 26546] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26546, si_uid=1000} ---
+[pid 26559] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26559, si_uid=1000} ---
+[pid 26549] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26546, si_uid=1000} ---
+strace: Process 26564 attached
+[pid 26564] +++ exited with 0 +++
+[pid 26551] +++ exited with 0 +++
+[pid 26550] +++ exited with 0 +++
+[pid 26549] +++ exited with 0 +++
+[pid 26548] +++ exited with 0 +++
+strace: Process 26565 attached
+strace: Process 26566 attached
+[pid 26546] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26546, si_uid=1000} ---
+strace: Process 26567 attached
+strace: Process 26568 attached
+strace: Process 26569 attached
+[pid 26559] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26559, si_uid=1000} ---
+[pid 26546] syscall_0x1b7(0xffffffffffffff9c, 0xc0001a43a0, 0x1, 0x200, 0, 0) = 0
+[pid 26546] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26546, si_uid=1000} ---
+[pid 26559] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26559, si_uid=1000} ---
+[pid 26562] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26559, si_uid=1000} ---
+[pid 26546] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26546, si_uid=1000} ---
+strace: Process 26573 attached
+[pid 26573] +++ exited with 0 +++
+[pid 26563] +++ exited with 0 +++
+[pid 26562] +++ exited with 0 +++
+[pid 26561] +++ exited with 0 +++
+[pid 26560] +++ exited with 0 +++
+strace: Process 26574 attached
+strace: Process 26575 attached
+[pid 26559] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26559, si_uid=1000} ---
+strace: Process 26576 attached
+strace: Process 26577 attached
+strace: Process 26578 attached
+[pid 26559] syscall_0x1b7(0xffffffffffffff9c, 0xc0001a43a0, 0x1, 0x200, 0, 0) = 0
+[pid 26546] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26546, si_uid=1000} ---
+[pid 26569] write(1, "amd64 gc\n", 9)   = 9
+[pid 26569] +++ exited with 0 +++
+[pid 26567] +++ exited with 0 +++
+[pid 26565] +++ exited with 0 +++
+[pid 26568] +++ exited with 0 +++
+[pid 26566] +++ exited with 0 +++
+[pid 26546] +++ exited with 0 +++
+[pid 26528] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26546, si_uid=1000, si_status=0, si_utime=0, si_stime=11} ---
+[pid 26559] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26559, si_uid=1000} ---
+[pid 26559] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26559, si_uid=1000} ---
+strace: Process 26582 attached
+[pid 26582] +++ exited with 0 +++
+strace: Process 26583 attached
+strace: Process 26584 attached
+strace: Process 26585 attached
+strace: Process 26586 attached
+strace: Process 26587 attached
+[pid 26583] write(1, "compile version go1.24.13\n", 26) = 26
+[pid 26586] +++ exited with 0 +++
+[pid 26587] +++ exited with 0 +++
+[pid 26585] +++ exited with 0 +++
+[pid 26584] +++ exited with 0 +++
+[pid 26583] +++ exited with 0 +++
+[pid 26577] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26583, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 26577] write(1, "{\n\t\"Dir\": \"/home/qrider/projects"..., 579) = 579
+[pid 26578] +++ exited with 0 +++
+[pid 26577] +++ exited with 0 +++
+[pid 26576] +++ exited with 0 +++
+[pid 26575] +++ exited with 0 +++
+[pid 26574] +++ exited with 0 +++
+[pid 26559] +++ exited with 0 +++
+[pid 26528] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26559, si_uid=1000, si_status=0, si_utime=1, si_stime=7} ---
+[pid 26534] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26535] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26528] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26528] syscall_0x1b7(0xffffffffffffff9c, 0xc00012c138, 0x1, 0x200, 0, 0) = 0
+strace: Process 26588 attached
+[pid 26534] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26528] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26533] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26528] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26535] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26533] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26543] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26543] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26588] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26543] syscall_0x1b7(0xffffffffffffff9c, 0xc000444060, 0x1, 0x200, 0, 0) = 0
+[pid 26528] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+strace: Process 26589 attached
+strace: Process 26590 attached
+strace: Process 26591 attached
+strace: Process 26592 attached
+strace: Process 26593 attached
+strace: Process 26594 attached
+strace: Process 26595 attached
+strace: Process 26596 attached
+strace: Process 26597 attached
+[pid 26589] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26589, si_uid=1000} ---
+strace: Process 26598 attached
+strace: Process 26599 attached
+[pid 26590] syscall_0x1b7(0xffffffffffffff9c, 0xc0001220c0, 0x1, 0x200, 0, 0) = 0
+[pid 26589] syscall_0x1b7(0xffffffffffffff9c, 0xc00018e0c0, 0x1, 0x200, 0, 0) = 0
+[pid 26589] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26589, si_uid=1000} ---
+[pid 26590] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26590, si_uid=1000} ---
+[pid 26590] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26590, si_uid=1000} ---
+[pid 26589] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26589, si_uid=1000} ---
+[pid 26589] write(1, "[go1.1 go1.2 go1.3 go1.4 go1.5 g"..., 147) = 147
+[pid 26597] +++ exited with 0 +++
+[pid 26598] +++ exited with 0 +++
+[pid 26595] +++ exited with 0 +++
+[pid 26593] +++ exited with 0 +++
+[pid 26599] +++ exited with 0 +++
+[pid 26589] +++ exited with 0 +++
+[pid 26534] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26589, si_uid=1000, si_status=0, si_utime=0, si_stime=2} ---
+[pid 26528] syscall_0x1b7(0xffffffffffffff9c, 0xc00002a258, 0x1, 0x200, 0, 0) = 0
+strace: Process 26600 attached
+strace: Process 26601 attached
+strace: Process 26602 attached
+strace: Process 26603 attached
+strace: Process 26604 attached
+[pid 26600] syscall_0x1b7(0xffffffffffffff9c, 0xc000012410, 0x1, 0x200, 0, 0) = 0
+[pid 26600] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26590] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26590, si_uid=1000} ---
+[pid 26600] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26590] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26590, si_uid=1000} ---
+strace: Process 26605 attached
+[pid 26605] +++ exited with 0 +++
+[pid 26596] +++ exited with 0 +++
+[pid 26594] +++ exited with 0 +++
+[pid 26592] +++ exited with 0 +++
+[pid 26591] +++ exited with 0 +++
+strace: Process 26606 attached
+strace: Process 26607 attached
+[pid 26590] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26590, si_uid=1000} ---
+strace: Process 26608 attached
+strace: Process 26609 attached
+strace: Process 26610 attached
+[pid 26590] syscall_0x1b7(0xffffffffffffff9c, 0xc0001240a0, 0x1, 0x200, 0, 0) = 0
+[pid 26590] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26590, si_uid=1000} ---
+[pid 26600] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26590] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26590, si_uid=1000} ---
+[pid 26600] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26602] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26611 attached
+[pid 26590] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26590, si_uid=1000} ---
+[pid 26611] +++ exited with 0 +++
+[pid 26604] +++ exited with 0 +++
+[pid 26603] +++ exited with 0 +++
+[pid 26602] +++ exited with 0 +++
+[pid 26601] +++ exited with 0 +++
+strace: Process 26612 attached
+strace: Process 26613 attached
+[pid 26600] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26614 attached
+strace: Process 26615 attached
+strace: Process 26616 attached
+[pid 26600] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26600] syscall_0x1b7(0xffffffffffffff9c, 0xc000010470, 0x1, 0x200, 0, 0) = 0
+[pid 26590] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26590, si_uid=1000} ---
+[pid 26590] write(1, "amd64 gc\n", 9)   = 9
+[pid 26609] +++ exited with 0 +++
+[pid 26608] +++ exited with 0 +++
+[pid 26607] +++ exited with 0 +++
+[pid 26606] +++ exited with 0 +++
+[pid 26610] +++ exited with 0 +++
+[pid 26590] +++ exited with 0 +++
+[pid 26547] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26590, si_uid=1000, si_status=0, si_utime=0, si_stime=8} ---
+[pid 26600] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26600] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26617 attached
+strace: Process 26618 attached
+strace: Process 26619 attached
+strace: Process 26620 attached
+strace: Process 26621 attached
+strace: Process 26622 attached
+strace: Process 26623 attached
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26619] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26600] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26624 attached
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26615] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26621] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26621] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26619] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26619] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26621] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26615] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26615] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26625 attached
+[pid 26615] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26626 attached
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26621] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26615] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26619] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26621] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26621] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26619] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26619] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26621] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26619] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26619] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26621] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26615] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26600] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26615] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26615] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26621] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26615] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26619] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26621] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26615] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26621] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26615] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26621] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26621] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26621] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26615] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26619] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26621] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26615] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26621] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26619] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26621] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26615] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26627 attached
+[pid 26627] +++ exited with 0 +++
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26621] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26619] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26615] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26633 attached
+strace: Process 26632 attached
+strace: Process 26631 attached
+strace: Process 26630 attached
+strace: Process 26634 attached
+strace: Process 26629 attached
+strace: Process 26628 attached
+strace: Process 26635 attached
+strace: Process 26636 attached
+strace: Process 26637 attached
+strace: Process 26638 attached
+strace: Process 26639 attached
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26640 attached
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26641 attached
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26642 attached
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26643 attached
+strace: Process 26647 attached
+strace: Process 26648 attached
+strace: Process 26646 attached
+strace: Process 26645 attached
+strace: Process 26644 attached
+strace: Process 26649 attached
+strace: Process 26650 attached
+strace: Process 26651 attached
+strace: Process 26652 attached
+strace: Process 26655 attached
+strace: Process 26656 attached
+strace: Process 26654 attached
+strace: Process 26653 attached
+strace: Process 26657 attached
+strace: Process 26658 attached
+strace: Process 26659 attached
+strace: Process 26660 attached
+strace: Process 26661 attached
+strace: Process 26666 attached
+strace: Process 26665 attached
+strace: Process 26664 attached
+strace: Process 26663 attached
+strace: Process 26662 attached
+strace: Process 26667 attached
+strace: Process 26668 attached
+strace: Process 26669 attached
+strace: Process 26670 attached
+strace: Process 26671 attached
+strace: Process 26676 attached
+strace: Process 26675 attached
+strace: Process 26674 attached
+strace: Process 26673 attached
+strace: Process 26672 attached
+strace: Process 26677 attached
+strace: Process 26678 attached
+strace: Process 26680 attached
+strace: Process 26679 attached
+strace: Process 26681 attached
+strace: Process 26683 attached
+strace: Process 26682 attached
+strace: Process 26684 attached
+strace: Process 26686 attached
+strace: Process 26685 attached
+strace: Process 26687 attached
+strace: Process 26689 attached
+strace: Process 26688 attached
+strace: Process 26690 attached
+strace: Process 26691 attached
+[pid 26638] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26638, si_uid=1000} ---
+[pid 26637] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26637, si_uid=1000} ---
+[pid 26636] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26636, si_uid=1000} ---
+[pid 26635] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26635, si_uid=1000} ---
+[pid 26634] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26634, si_uid=1000} ---
+[pid 26633] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26633, si_uid=1000} ---
+[pid 26632] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26632, si_uid=1000} ---
+[pid 26631] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26631, si_uid=1000} ---
+[pid 26630] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26630, si_uid=1000} ---
+[pid 26629] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26629, si_uid=1000} ---
+[pid 26628] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26628, si_uid=1000} ---
+[pid 26639] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26639, si_uid=1000} ---
+[pid 26676] write(1, "compile version go1.24.13\n", 26 <unfinished ...>
+[pid 26675] write(1, "compile version go1.24.13\n", 26 <unfinished ...>
+[pid 26674] write(1, "compile version go1.24.13\n", 26 <unfinished ...>
+[pid 26673] write(1, "compile version go1.24.13\n", 26 <unfinished ...>
+[pid 26672] write(1, "compile version go1.24.13\n", 26 <unfinished ...>
+[pid 26676] <... write resumed>)        = 26
+[pid 26675] <... write resumed>)        = 26
+[pid 26674] <... write resumed>)        = 26
+[pid 26673] <... write resumed>)        = 26
+[pid 26672] <... write resumed>)        = 26
+[pid 26680] write(1, "compile version go1.24.13\n", 26 <unfinished ...>
+[pid 26679] write(1, "compile version go1.24.13\n", 26 <unfinished ...>
+[pid 26678] write(1, "compile version go1.24.13\n", 26 <unfinished ...>
+[pid 26647] +++ exited with 0 +++
+[pid 26644] +++ exited with 0 +++
+[pid 26680] <... write resumed>)        = 26
+[pid 26679] <... write resumed>)        = 26
+[pid 26678] <... write resumed>)        = 26
+[pid 26676] +++ exited with 0 +++
+[pid 26675] +++ exited with 0 +++
+[pid 26674] +++ exited with 0 +++
+[pid 26673] +++ exited with 0 +++
+[pid 26672] +++ exited with 0 +++
+[pid 26666] +++ exited with 0 +++
+[pid 26665] +++ exited with 0 +++
+[pid 26664] +++ exited with 0 +++
+[pid 26663] +++ exited with 0 +++
+[pid 26662] +++ exited with 0 +++
+[pid 26657] +++ exited with 0 +++
+[pid 26656] +++ exited with 0 +++
+[pid 26655] +++ exited with 0 +++
+[pid 26654] +++ exited with 0 +++
+[pid 26653] +++ exited with 0 +++
+[pid 26648] +++ exited with 0 +++
+[pid 26646] +++ exited with 0 +++
+[pid 26645] +++ exited with 0 +++
+[pid 26680] +++ exited with 0 +++
+[pid 26651] +++ exited with 0 +++
+[pid 26649] +++ exited with 0 +++
+[pid 26679] +++ exited with 0 +++
+[pid 26678] +++ exited with 0 +++
+[pid 26668] +++ exited with 0 +++
+[pid 26667] +++ exited with 0 +++
+[pid 26659] +++ exited with 0 +++
+[pid 26658] +++ exited with 0 +++
+[pid 26650] +++ exited with 0 +++
+[pid 26637] +++ exited with 0 +++
+[pid 26636] +++ exited with 0 +++
+[pid 26635] +++ exited with 0 +++
+[pid 26634] +++ exited with 0 +++
+[pid 26633] +++ exited with 0 +++
+[pid 26669] +++ exited with 0 +++
+[pid 26642] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26637, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 26632] +++ exited with 0 +++
+[pid 26631] +++ exited with 0 +++
+[pid 26660] +++ exited with 0 +++
+[pid 26630] +++ exited with 0 +++
+[pid 26626] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26632, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 26643] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26630, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 26682] write(1, "compile version go1.24.13\n", 26 <unfinished ...>
+[pid 26681] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26638, si_uid=1000} ---
+[pid 26682] <... write resumed>)        = 26
+[pid 26682] +++ exited with 0 +++
+[pid 26671] +++ exited with 0 +++
+[pid 26661] +++ exited with 0 +++
+[pid 26652] +++ exited with 0 +++
+[pid 26629] +++ exited with 0 +++
+[pid 26643] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26629, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 26638] write(1, "compile version go1.24.13\n", 26) = 26
+[pid 26691] write(1, "compile version go1.24.13\n", 26 <unfinished ...>
+[pid 26628] write(1, "compile version go1.24.13\n", 26 <unfinished ...>
+[pid 26691] <... write resumed>)        = 26
+[pid 26628] <... write resumed>)        = 26
+[pid 26688] +++ exited with 0 +++
+[pid 26685] +++ exited with 0 +++
+[pid 26681] +++ exited with 0 +++
+[pid 26670] +++ exited with 0 +++
+[pid 26691] +++ exited with 0 +++
+[pid 26690] +++ exited with 0 +++
+[pid 26689] +++ exited with 0 +++
+[pid 26687] +++ exited with 0 +++
+[pid 26686] +++ exited with 0 +++
+[pid 26684] +++ exited with 0 +++
+[pid 26683] +++ exited with 0 +++
+[pid 26677] +++ exited with 0 +++
+[pid 26638] +++ exited with 0 +++
+[pid 26642] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26638, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 26639] +++ exited with 0 +++
+[pid 26628] +++ exited with 0 +++
+[pid 26625] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26639, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 26600] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26628, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+strace: Process 26692 attached
+strace: Process 26693 attached
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26621] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26694 attached
+strace: Process 26695 attached
+[pid 26643] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26619] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26619] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26615] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26696 attached
+strace: Process 26697 attached
+strace: Process 26698 attached
+[pid 26693] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26693, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26699 attached
+strace: Process 26700 attached
+strace: Process 26701 attached
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26702 attached
+strace: Process 26703 attached
+[pid 26692] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26692, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26704 attached
+strace: Process 26705 attached
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26706 attached
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26707 attached
+[pid 26615] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26708 attached
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26709 attached
+strace: Process 26710 attached
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26711 attached
+strace: Process 26712 attached
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26713 attached
+strace: Process 26714 attached
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26715 attached
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26693] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26693, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26700] write(1, "asm version go1.24.13\n", 22) = 22
+[pid 26615] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26702] +++ exited with 0 +++
+[pid 26700] +++ exited with 0 +++
+[pid 26699] +++ exited with 0 +++
+[pid 26698] +++ exited with 0 +++
+[pid 26697] +++ exited with 0 +++
+[pid 26693] +++ exited with 0 +++
+[pid 26624] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26693, si_uid=1000, si_status=0, si_utime=0, si_stime=1} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26692] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26692, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26707] write(1, "asm version go1.24.13\n", 22) = 22
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26707] +++ exited with 0 +++
+[pid 26705] +++ exited with 0 +++
+[pid 26704] +++ exited with 0 +++
+[pid 26703] +++ exited with 0 +++
+[pid 26701] +++ exited with 0 +++
+[pid 26692] +++ exited with 0 +++
+[pid 26618] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26692, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 26619] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26716 attached
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26695] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26695, si_uid=1000} ---
+[pid 26619] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26694] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26694, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26712] write(1, "asm version go1.24.13\n", 22) = 22
+[pid 26714] +++ exited with 0 +++
+[pid 26712] +++ exited with 0 +++
+[pid 26710] +++ exited with 0 +++
+[pid 26708] +++ exited with 0 +++
+[pid 26615] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26695] +++ exited with 0 +++
+[pid 26713] write(1, "asm version go1.24.13\n", 22 <unfinished ...>
+[pid 26642] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26695, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 26713] <... write resumed>)        = 22
+[pid 26715] +++ exited with 0 +++
+[pid 26713] +++ exited with 0 +++
+[pid 26711] +++ exited with 0 +++
+[pid 26709] +++ exited with 0 +++
+[pid 26694] +++ exited with 0 +++
+[pid 26626] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26694, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26615] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26717 attached
+strace: Process 26718 attached
+strace: Process 26719 attached
+strace: Process 26720 attached
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26696] write(1, "asm version go1.24.13\n", 22) = 22
+[pid 26719] +++ exited with 0 +++
+[pid 26718] +++ exited with 0 +++
+[pid 26717] +++ exited with 0 +++
+[pid 26720] +++ exited with 0 +++
+[pid 26696] +++ exited with 0 +++
+[pid 26642] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26696, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+strace: Process 26721 attached
+strace: Process 26722 attached
+strace: Process 26723 attached
+strace: Process 26724 attached
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26643] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26615] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26706] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26706, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26724] write(1, "asm version go1.24.13\n", 22) = 22
+strace: Process 26725 attached
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26724] +++ exited with 0 +++
+[pid 26723] +++ exited with 0 +++
+[pid 26722] +++ exited with 0 +++
+[pid 26721] +++ exited with 0 +++
+[pid 26706] +++ exited with 0 +++
+[pid 26612] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26706, si_uid=1000, si_status=0, si_utime=0, si_stime=1} ---
+strace: Process 26726 attached
+strace: Process 26727 attached
+strace: Process 26728 attached
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26643] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] write(5, "\1\0\0\0\0\0\0\0", 8) = 8
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26643] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26716] write(1, "asm version go1.24.13\n", 22) = 22
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26727] +++ exited with 0 +++
+[pid 26726] +++ exited with 0 +++
+[pid 26725] +++ exited with 0 +++
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26728] +++ exited with 0 +++
+[pid 26716] +++ exited with 0 +++
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26716, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26643] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26643] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26643] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26643] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26643] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26729 attached
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26643] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26730 attached
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26731 attached
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26732 attached
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26733 attached
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26729] write(1, "cgo version go1.24.13\n", 22) = 22
+[pid 26733] +++ exited with 0 +++
+[pid 26732] +++ exited with 0 +++
+[pid 26731] +++ exited with 0 +++
+[pid 26730] +++ exited with 0 +++
+[pid 26729] +++ exited with 0 +++
+[pid 26613] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26729, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26643] syscall_0x1b7(0xffffffffffffff9c, 0xc000726a50, 0x1, 0x200, 0, 0) = 0
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+strace: Process 26734 attached
+[pid 26643] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26643] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26734] write(2, "Using built-in specs.\n", 22 <unfinished ...>
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26734] <... write resumed>)        = 22
+[pid 26734] write(2, "COLLECT_GCC=gcc\n", 16 <unfinished ...>
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26734] <... write resumed>)        = 16
+[pid 26734] write(2, "OFFLOAD_TARGET_NAMES=nvptx-none:"..., 36) = 36
+[pid 26734] write(2, "OFFLOAD_TARGET_DEFAULT=1\n", 25) = 25
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26734] write(2, "Target: x86_64-linux-gnu\n", 25) = 25
+[pid 26734] write(2, "Configured with: ../src/configur"..., 1074) = 1074
+[pid 26734] write(2, "Thread model: posix\n", 20) = 20
+[pid 26734] write(2, "gcc version 9.4.0 (Ubuntu 9.4.0-"..., 51 <unfinished ...>
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26734] <... write resumed>)        = 51
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26734] write(2, "COLLECT_GCC_OPTIONS='-c' '-mtune"..., 58) = 58
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26734] write(2, " /usr/lib/gcc/x86_64-linux-gnu/9"..., 36) = 36
+[pid 26734] write(2, " -quiet", 7)      = 7
+[pid 26734] write(2, " -imultiarch", 12) = 12
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26734] write(2, " x86_64-linux-gnu", 17) = 17
+[pid 26734] write(2, " -", 2)           = 2
+[pid 26734] write(2, " -quiet", 7)      = 7
+[pid 26734] write(2, " -dumpbase", 10)  = 10
+[pid 26734] write(2, " -", 2)           = 2
+[pid 26734] write(2, " \"", 2)          = 2
+[pid 26734] write(2, "-", 1)            = 1
+[pid 26734] write(2, "m", 1)            = 1
+[pid 26734] write(2, "t", 1)            = 1
+[pid 26734] write(2, "u", 1)            = 1
+[pid 26734] write(2, "n", 1)            = 1
+[pid 26734] write(2, "e", 1)            = 1
+[pid 26734] write(2, "=", 1)            = 1
+[pid 26734] write(2, "g", 1)            = 1
+[pid 26734] write(2, "e", 1)            = 1
+[pid 26734] write(2, "n", 1)            = 1
+[pid 26734] write(2, "e", 1)            = 1
+[pid 26734] write(2, "r", 1)            = 1
+[pid 26734] write(2, "i", 1)            = 1
+[pid 26734] write(2, "c", 1)            = 1
+[pid 26734] write(2, "\"", 1)           = 1
+[pid 26734] write(2, " \"", 2)          = 2
+[pid 26734] write(2, "-", 1)            = 1
+[pid 26734] write(2, "m", 1)            = 1
+[pid 26734] write(2, "a", 1)            = 1
+[pid 26734] write(2, "r", 1)            = 1
+[pid 26734] write(2, "c", 1)            = 1
+[pid 26734] write(2, "h", 1)            = 1
+[pid 26734] write(2, "=", 1)            = 1
+[pid 26734] write(2, "x", 1)            = 1
+[pid 26734] write(2, "8", 1)            = 1
+[pid 26734] write(2, "6", 1)            = 1
+[pid 26734] write(2, "-", 1)            = 1
+[pid 26734] write(2, "6", 1)            = 1
+[pid 26734] write(2, "4", 1)            = 1
+[pid 26734] write(2, "\"", 1)           = 1
+[pid 26734] write(2, " -auxbase", 9)    = 9
+[pid 26734] write(2, " -", 2)           = 2
+[pid 26734] write(2, " -fasynchronous-unwind-tables", 29) = 29
+[pid 26734] write(2, " -fstack-protector-strong", 25) = 25
+[pid 26734] write(2, " -Wformat", 9)    = 9
+[pid 26734] write(2, " -Wformat-security", 18) = 18
+[pid 26734] write(2, " -fstack-clash-protection", 25) = 25
+[pid 26734] write(2, " -fcf-protection", 16) = 16
+[pid 26734] write(2, " -o", 3)          = 3
+[pid 26734] write(2, " /tmp/ccz0JxvH.s", 16) = 16
+[pid 26734] write(2, "\n", 1)           = 1
+[pid 26734] write(2, "COLLECT_GCC_OPTIONS='-c' '-mtune"..., 58) = 58
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26734] write(2, " as", 3)          = 3
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26734] write(2, " --64", 5)        = 5
+[pid 26734] write(2, " -o", 3)          = 3
+[pid 26734] write(2, " -.o", 4)         = 4
+[pid 26734] write(2, " /tmp/ccz0JxvH.s", 16) = 16
+[pid 26734] write(2, "\n", 1)           = 1
+[pid 26734] write(2, "COMPILER_PATH=/usr/lib/gcc/x86_6"..., 175) = 175
+[pid 26734] write(2, "LIBRARY_PATH=/usr/lib/gcc/x86_64"..., 292) = 292
+[pid 26734] write(2, "COLLECT_GCC_OPTIONS='-c' '-mtune"..., 58) = 58
+[pid 26734] +++ exited with 0 +++
+[pid 26613] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26734, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26643] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26643] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26625] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26643] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26643] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26643] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26643] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26643] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26643] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26624] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26618] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26616] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26617] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26641] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] write(1, "{\n\t\"Dir\": \"/home/qrider/go/pkg/m"..., 4096) = 4096
+[pid 26620] write(1, "mod/golang.org/toolchain@v0.0.1-"..., 4096) = 4096
+[pid 26620] write(1, "geredesign_on.go\",\n\t\t\"exp_fieldt"..., 4096) = 4096
+[pid 26620] write(1, "ort\": \"/home/qrider/.cache/go-bu"..., 4096) = 4096
+[pid 26620] write(1, "\t\"defs_linux_amd64.go\",\n\t\t\"sysca"..., 4096) = 4096
+[pid 26620] write(1, "\"traceallocfree.go\",\n\t\t\"tracebac"..., 14937) = 14937
+[pid 26620] write(1, "\n{\n\t\"Dir\": \"/home/qrider/go/pkg/"..., 4096) = 4096
+[pid 26620] write(1, "pOnly\": true,\n\t\"GoFiles\": [\n\t\t\"b"..., 4096) = 4096
+[pid 26620] write(1, "yscall_linux_386.go\",\n\t\t\"syscall"..., 6604) = 6604
+[pid 26620] write(1, "\n{\n\t\"Dir\": \"/home/qrider/go/pkg/"..., 4096) = 4096
+[pid 26620] write(1, "6f008eb1823535476e7cdeb24b94e068"..., 4096) = 4096
+[pid 26620] write(1, "\t\t\"ftoaryu.go\",\n\t\t\"isprint.go\",\n"..., 4096) = 4096
+[pid 26620] write(1, "utf8\"\n\t]\n}\n{\n\t\"Dir\": \"/home/qrid"..., 4096) = 4096
+[pid 26620] write(1, "laris.s\"\n\t],\n\t\"Imports\": [\n\t\t\"ru"..., 4096) = 4096
+[pid 26620] write(1, "rno.go\",\n\t\t\"exec.go\",\n\t\t\"exec_li"..., 4096) = 4096
+[pid 26620] write(1, "\",\n\t\t\"io\",\n\t\t\"iter\",\n\t\t\"math/bit"..., 4096) = 4096
+[pid 26620] write(1, "ndicator.go\",\n\t\t\"notasan.go\",\n\t\t"..., 4096) = 4096
+[pid 26620] write(1, "hes.go\",\n\t\t\"keccakf.go\",\n\t\t\"sha3"..., 4096) = 4096
+[pid 26620] write(1, "/golang.org/toolchain@v0.0.1-go1"..., 4096) = 4096
+[pid 26620] write(1, "al/fips140/alias\",\n\t\t\"crypto/int"..., 4096) = 4096
+[pid 26620] write(1, "loatmarsh.go\",\n\t\t\"ftoa.go\",\n\t\t\"i"..., 4096) = 4096
+[pid 26620] write(1, "ang.org/toolchain@v0.0.1-go1.24."..., 4096) = 4096
+[pid 26620] write(1, "cc_sigaction.c\",\n\t\t\"gcc_stack_un"..., 4096) = 4096
+[pid 26620] write(1, "\t\"fd_js.go\",\n\t\t\"fd_plan9.go\",\n\t\t"..., 4096) = 4096
+[pid 26620] write(1, "53d9d3d14e2eee9909544db7e1-d\",\n\t"..., 4096) = 4096
+[pid 26620] write(1, "13.linux-amd64/src/compress/flat"..., 4096) = 4096
+[pid 26620] write(1, "o\",\n\t\t\"p256.go\",\n\t\t\"p256_fiat64."..., 4096) = 4096
+[pid 26620] write(1, "\t\"math/big\",\n\t\t\"sync\"\n\t]\n}\n{\n\t\"D"..., 4096) = 4096
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] write(1, "oding/asn1\",\n\t\"Name\": \"asn1\",\n\t\""..., 4096) = 4096
+[pid 26623] write(1, "19\",\n\t\t\"crypto/internal/fips140/"..., 4096) = 4096
+[pid 26623] write(1, "rue,\n\t\"GoFiles\": [\n\t\t\"alias.go\"\n"..., 4096) = 4096
+[pid 26623] write(1, "y1305.go\",\n\t\t\"chacha20poly1305_a"..., 4096) = 4096
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26642] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26614] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] write(1, "6.go\"\n\t],\n\t\"CompiledGoFiles\": [\n"..., 4096) = 4096
+[pid 26623] write(1, "\n\t\t\"root_unix.go\",\n\t\t\"sec1.go\",\n"..., 4096 <unfinished ...>
+[pid 26626] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] <... write resumed>)        = 4096
+[pid 26613] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] write(1, "transform.go\"\n\t],\n\t\"CompiledGoFi"..., 4096) = 4096
+[pid 26623] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26620] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26622] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26600, si_uid=1000} ---
+[pid 26623] write(1, "ie.go\",\n\t\t\"trie13.0.0.go\",\n\t\t\"tr"..., 4096) = 4096
+[pid 26623] write(1, "tedprintable\",\n\t\"Name\": \"quotedp"..., 4096) = 4096
+[pid 26623] write(1, "/golang.org/x/net/http2/hpack\",\n"..., 4096) = 4096
+[pid 26623] write(1, "m/99designs/gqlgen@v0.17.55\",\n\t\t"..., 531) = 531
+[pid 26643] +++ exited with 0 +++
+[pid 26642] +++ exited with 0 +++
+[pid 26641] +++ exited with 0 +++
+[pid 26640] +++ exited with 0 +++
+[pid 26626] +++ exited with 0 +++
+[pid 26625] +++ exited with 0 +++
+[pid 26624] +++ exited with 0 +++
+[pid 26623] +++ exited with 0 +++
+[pid 26622] +++ exited with 0 +++
+[pid 26621] +++ exited with 0 +++
+[pid 26620] +++ exited with 0 +++
+[pid 26619] +++ exited with 0 +++
+[pid 26618] +++ exited with 0 +++
+[pid 26617] +++ exited with 0 +++
+[pid 26616] +++ exited with 0 +++
+[pid 26615] +++ exited with 0 +++
+[pid 26614] +++ exited with 0 +++
+[pid 26613] +++ exited with 0 +++
+[pid 26612] +++ exited with 0 +++
+[pid 26600] +++ exited with 0 +++
+[pid 26547] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=26600, si_uid=1000, si_status=0, si_utime=22, si_stime=88} ---
+[pid 26543] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26533] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26533] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+strace: Process 26750 attached
+[pid 26533] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26547] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26588] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26588] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26588] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26533] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+strace: Process 26751 attached
+strace: Process 26752 attached
+[pid 26547] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26750] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=26528, si_uid=1000} ---
+[pid 26752] +++ exited with 1 +++
+[pid 26588] +++ exited with 1 +++
+[pid 26547] +++ exited with 1 +++
+[pid 26534] +++ exited with 1 +++
+[pid 26751] +++ exited with 1 +++
+[pid 26750] +++ exited with 1 +++
+[pid 26543] +++ exited with 1 +++
+[pid 26536] +++ exited with 1 +++
+[pid 26535] +++ exited with 1 +++
+[pid 26533] +++ exited with 1 +++
+[pid 26532] +++ exited with 1 +++
++++ exited with 1 +++

@@ -1,0 +1,15 @@
+Index: prompt-state
+===================================================================
+--- prompt-state	before
++++ prompt-state	after
+@@ -1,9 +1,9 @@
+ Model: claude-opus-4-6
+ 
+ === System Prompt ===
+ 
+-x-anthropic-billing-header: cc_version=2.1.37.fbe; cc_entrypoint=claude-vscode; cch=00000;
++x-anthropic-billing-header: cc_version=2.1.37.4ab; cc_entrypoint=claude-vscode; cch=00000;
+ 
+ You are Claude Code, Anthropic's official CLI for Claude, running within the Claude Agent SDK.
+ 
+ 

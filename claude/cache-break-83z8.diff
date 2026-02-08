@@ -1,0 +1,55 @@
+Index: prompt-state
+===================================================================
+--- prompt-state	before
++++ prompt-state	after
+@@ -84,10 +84,49 @@
+ - Use the Write and Edit tools to update your memory files
+ 
+ ## MEMORY.md
+ 
+-Your MEMORY.md is currently empty. As you complete tasks, write down key learnings, patterns, and insights so you can be more effective in future conversations. Anything saved in MEMORY.md will be included in your system prompt next time.
++# Ledger Project Memory
+ 
++## Project Overview
++Multi-tenant SaaS ("Ledger") that turns Stripe data into GAAP-compliant double-entry books.
++- **Spec**: `spec.md` (1122 lines)
++- **Plan**: `.claude/plans/magical-hopping-tide.md` (7 phases, MVP = Phase 0-4)
++- **Reference code**: `code_references/` has 60+ files (JSX/TSX components, Go scaffold, SQL, GraphQL schemas)
++
++## Project Structure
++```
++api/         - Go backend (chi, gqlgen, sqlc, pgx)
++web/         - React SPA (Vite 6, TanStack Router, urql, Tailwind v4)
++db/          - Drizzle ORM schemas + migrations
++deploy/      - Dockerfiles
++```
++
++## Phase Status
++- **Phase 0**: COMPLETE - Scaffolding + codegen pipeline working
++- **Phase 1-7**: Not started
++
++## Key Technical Details
++- Go module: `github.com/riderlabs/ledger/api`, Go 1.24
++- gqlgen v0.17.86 (upgraded from v0.17.55), gqlparser v2.5.31
++- 12 GraphQL schema files in `api/internal/graph/schema/`
++- 86 resolver methods generated in `schema.resolvers.go`
++- sqlc reads migrations from `../db/drizzle/migrations/`, needs `-f sqlc.yaml` flag
++- Web codegen excludes `src/api/generated` from tsconfig (noUnusedLocals conflict)
++- "BillingSubscription" used instead of "Subscription" to avoid GraphQL root type conflict
++
++## Gotchas & Lessons
++- See [gotchas.md](gotchas.md) for detailed notes
++
++## Key Files
++| File | Purpose |
++|------|---------|
++| `api/gqlgen.yml` | Schema-first GraphQL config |
++| `api/sqlc.yaml` | SQL→Go type generation |
++| `api/internal/graph/schema.resolvers.go` | All resolver stubs (TODO) |
++| `db/drizzle.config.ts` | Migration generation config |
++| `web/codegen.ts` | GraphQL→TypeScript codegen |
++
+ # Environment
+ You have been invoked in the following environment: 
+  - Primary working directory: /home/qrider/projects/inblack_accounting
+   - Is a git repository: false

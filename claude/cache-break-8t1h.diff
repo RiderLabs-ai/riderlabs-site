@@ -1,0 +1,44 @@
+Index: prompt-state
+===================================================================
+--- prompt-state	before
++++ prompt-state	after
+@@ -105,10 +105,38 @@
+ - Use the Write and Edit tools to update your memory files
+ 
+ ## MEMORY.md
+ 
+-Your MEMORY.md is currently empty. As you complete tasks, write down key learnings, patterns, and insights so you can be more effective in future conversations. Anything saved in MEMORY.md will be included in your system prompt next time.
++# Shitlist Pro — Project Memory
+ 
++## Architecture
++- pnpm monorepo: `packages/shared`, `packages/workers`, `packages/site`
++- Workers: Cloudflare Workers with cron triggers (pipeline + R2 asset proxy)
++- Site: Astro static site on Cloudflare Pages
++- `Env` type lives in `packages/workers/src/env.ts` (NOT shared — needs CF Worker types)
++
++## Cloudflare Resources
++- Account: `197f48fa688f5abb4f7a56ae49f304e9` (qdrider@gmail.com)
++- R2 Bucket: `shitlist-pro-assets`
++- KV: QUEUE=`63cbe2dd...`, STATE=`ebfc10ae...`, PUBLISHED=`fab64d1c...`
++- Worker: `shitlist-pro-pipeline` at `https://shitlist-pro-pipeline.qdrider.workers.dev`
++- Pages: `shitlist-pro` at `https://shitlist-pro.pages.dev`
++
++## Key Patterns
++- Worker index.ts routes cron triggers AND serves as R2 asset proxy (`/entries/*`, `/categories/*`, `/index.json`)
++- Site fetches manifests from worker URL at build time (with try/catch for offline builds)
++- CSS: `@import` must come BEFORE `@tailwind` directives
++- Tailwind typography plugin used for `prose-oracle` class
++
++## Deploy Commands
++- Workers: `cd packages/workers && npx wrangler deploy`
++- Site: `cd packages/site && npx astro build && npx wrangler pages deploy dist --project-name shitlist-pro`
++
++## Remaining Setup
++- User needs to set API secrets via `wrangler secret put` (Anthropic, Replicate, X, Brave, PAGES_DEPLOY_HOOK_URL)
++- Domain `shitlist.pro` needs to be configured in Cloudflare Pages custom domains
++- R2 public domain could replace asset proxy if enabled in CF dashboard
++
+ # Environment
+ You have been invoked in the following environment: 
+  - Primary working directory: /home/qrider/projects/shitlist-pro
+   - Is a git repository: false

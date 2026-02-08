@@ -1,0 +1,51 @@
+Index: prompt-state
+===================================================================
+--- prompt-state	before
++++ prompt-state	after
+@@ -84,10 +84,45 @@
+ - Use the Write and Edit tools to update your memory files
+ 
+ ## MEMORY.md
+ 
+-Your MEMORY.md is currently empty. As you complete tasks, write down key learnings, patterns, and insights so you can be more effective in future conversations. Anything saved in MEMORY.md will be included in your system prompt next time.
++# Simple Tools Project Memory
+ 
++## Project Overview
++- Screenshot & file sharing SaaS (monorepo: pnpm + Turborepo)
++- **API**: Cloudflare Workers + Hono, D1, R2, KV, BetterAuth, Stripe
++- **Web**: React Router v7 + Tailwind v4
++- **Marketing**: Astro + Tailwind v4
++- **Shared**: Types, validators (Zod), constants
++
++## Environment Notes
++- Working dir is WSL path but shell runs on Windows
++- `pnpm` commands must use `wsl -e bash -c "cd /home/qrider/projects/simple-tools && ..."` due to UNC path issues
++- `workerd` requires GLIBC 2.32+ (WSL Ubuntu version may be too old for local dev server)
++- Write files using `//wsl.localhost/Ubuntu/home/qrider/projects/simple-tools/...` paths
++
++## Key Architecture Decisions
++- BetterAuth uses per-request factory pattern (`createAuth(c.env)`) — D1 bindings only available inside fetch handler
++- Never use `process.env` in Workers — always `c.env`
++- R2 uploads proxied through Worker (no presigned URLs)
++- Share passwords use SHA-256 via Web Crypto API
++- Stripe webhooks use `constructEventAsync` (not sync version)
++- D1 queries use raw SQL with helper functions (no ORM) for Workers performance
++- ULID generation uses Web Crypto's `crypto.getRandomValues`
++
++## File Structure
++- `packages/shared/` — types, constants, validators, ULID util
++- `apps/api/` — Hono API with routes: auth, captures, files, shares, teams, billing, user
++- `apps/web/` — React Router v7 dashboard with routes file-based routing
++- `apps/marketing/` — Astro static site
++- `tests/` — Playwright E2E tests
++
++## Gotchas
++- `better-auth` latest is 1.4.x (not 1.5.x) as of Feb 2026
++- `better-call` peer dependency wants zod@^4.0.0 but we use zod@3.x (warning, not blocking)
++- Shared package tsconfig needs `"lib": ["ES2022", "DOM"]` for `crypto` global
++- `D1Database.prepare().first<T>('col')` returns the column value, not an object — use `.first<T>()` and access `.count`
++
+ # Environment
+ You have been invoked in the following environment: 
+  - Primary working directory: \\wsl.localhost\Ubuntu\home\qrider\projects\simple-tools
+   - Is a git repository: false

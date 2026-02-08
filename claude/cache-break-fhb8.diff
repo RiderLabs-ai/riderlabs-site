@@ -1,0 +1,22 @@
+Index: prompt-state
+===================================================================
+--- prompt-state	before
++++ prompt-state	after
+@@ -125,8 +125,17 @@
+ 15: Competitive Landscape (was 14)
+ 16: Design Decisions (was 15, absorbed Open Questions + Recently Resolved)
+ 17: Glossary
+ 
++## Step 5 Lessons Learned
++- **SET LOCAL bug**: PG `SET LOCAL ... = $1` fails with pgx extended query protocol. Use `SELECT set_config('...', $1, true)` instead.
++- **UUID format**: Only hex (0-9, a-f). Don't use `p`, `v`, `w`, `t` prefixes in deterministic seed UUIDs.
++- **Seed tenant ID**: `10000000-0000-0000-0000-000000000001`, user: `20000000-...-001`
++- **DB missing columns**: Added `default_currency`, `fiscal_year_start_month`, `stripe_connected` to `shared.tenants`
++- **Enum mapping**: DB lowercase → GQL uppercase via generic `gqlEnum[T](v)` / `dbEnum[T](v)`
++- **NUMERIC scanning**: Use `::text` cast in SQL, scan as string, wrap in `model.Decimal`
++- **Go toolchain**: `GOTOOLCHAIN=go1.22.5` required for gqlgen since system Go is 1.22.2
++
+ ## Owner Preferences (from my-thoughts.md)
+ - "Complexity is the enemy" — strong preference for simplicity
+ - Vibe-coded storefronts, not complex admin UIs
+ - Marketing/SEO automation is core, not add-on
